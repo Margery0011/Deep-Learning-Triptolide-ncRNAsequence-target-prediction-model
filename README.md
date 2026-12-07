@@ -1,5 +1,16 @@
 # Nucleic acid target prediction model of triptolide
 
+## Project at a glance
+
+Docking triptolide against RNA one sequence at a time is slow. This project trains a deep learning model (Conv1D + BiLSTM + RNN) on existing triptolide–miRNA docking affinities. It then scores the human piRNA library to nominate new triptolide binding targets.
+
+**Slide deck (10 slides, opens in the browser, no download needed):** [triptolide-ncRNA-target-prediction.pdf](triptolide-ncRNA-target-prediction.pdf)
+· Editable version: [triptolide-ncRNA-target-prediction.pptx](triptolide-ncRNA-target-prediction.pptx)
+
+| The question | The pipeline |
+|---|---|
+| ![Slide 2](pics/slides/slide-02.png) | ![Slide 3](pics/slides/slide-03.png) |
+
 ## Introduction 
 
 Based on the binding information of triptolide and microRNA to build and train a deep learning model for the combination prediction of triptolide and a nucleic acid sequence, and use the library to verify the model, that is, apply this model to the piRNA database to find triptolide target, and compare the obtained results with the results of molecular docking experiments.
